@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clean Link Copier Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Clean Link Copier</h1>
+      </header>
+
+      <section class="panel">
+        <label>
+          Copy mode
+          <select id="copyMode">
+            <option value="markdown">Markdown text</option>
+            <option value="rich">Rich link for docs</option>
+            <option value="html">HTML text</option>
+            <option value="plain">Plain title + URL</option>
+            <option value="url">URL only</option>
+          </select>
+        </label>
+
+        <label>
+          Title template
+          <input id="titleTemplate" spellcheck="false">
+        </label>
+
+        <label>
+          Markdown / text template
+          <textarea id="textTemplate" rows="3" spellcheck="false"></textarea>
+        </label>
+
+        <label>
+          HTML template
+          <textarea id="htmlTemplate" rows="3" spellcheck="false"></textarea>
+        </label>
+
+        <label>
+          Title cleanup regex, one per line
+          <textarea id="stripPatterns" rows="6" spellcheck="false"></textarea>
+        </label>
+
+        <div class="actions">
+          <button id="save" type="button">Save</button>
+          <button id="reset" type="button">Reset defaults</button>
+          <span id="status" role="status"></span>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Preview</h2>
+        <label>
+          Raw title
+          <input id="previewTitle" spellcheck="false">
+        </label>
+        <label>
+          URL
+          <input id="previewUrl" spellcheck="false">
+        </label>
+        <pre id="previewOutput"></pre>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
